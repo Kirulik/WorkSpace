@@ -9,16 +9,19 @@
 <body>
   <div class="app">
     <aside class="sidebar">
-      <div class="brand">
+      <button type="button" id="brand-home" class="brand" title="На главную">
         <div class="brand-name">UniServer</div>
         <div class="brand-sub">Script API</div>
-      </div>
+      </button>
       <label class="search-wrap">
         <span class="search-label">Поиск</span>
         <input id="search" type="search" placeholder="Функция, раздел…" autocomplete="off" />
       </label>
       <div id="search-results" class="search-results hidden"></div>
       <nav id="nav" class="nav" aria-label="Разделы"></nav>
+    </aside>
+    <aside id="toc" class="toc hidden" aria-label="Функции раздела">
+      <nav id="toc-nav" class="toc-nav"></nav>
     </aside>
     <main class="main">
       <header class="top">
