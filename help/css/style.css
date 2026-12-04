@@ -1,4 +1,5 @@
 :root {
+  --ui-scale: 1;
   --bg: #eff1f5;
   --panel: #ffffff;
   --sidebar: #ffffff;
@@ -15,7 +16,12 @@
   --warn-bg: #f3f5f9;
   --warn-border: #777f8b;
   --radius: 6px;
-  --sidebar-width: 280px;
+  --sidebar-width: calc(280px * var(--ui-scale));
+  --main-max-width: calc(960px * var(--ui-scale));
+  --toc-extra-width: calc(30px * var(--ui-scale));
+  /* Суммарная ширина второго сайдбара (карточки + скролл) */
+  --toc-lane-width: 220px;
+  --toc-main-gap: 12px;
   --sidebar-pad-y: 1.25rem;
   --brand-pad-top: 0.25rem;
   --brand-pad-bottom: 1rem;
@@ -49,12 +55,16 @@ body {
   font-family: var(--font);
   color: var(--text);
   background: var(--bg);
+  overflow: hidden;
 }
 
 .app {
   display: grid;
-  grid-template-columns: var(--sidebar-width) 1fr;
-  min-height: 100%;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  height: 100%;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 .sidebar {
@@ -65,9 +75,7 @@ body {
   color: var(--sidebar-text);
   border-right: 1px solid var(--sidebar-border);
   padding: var(--sidebar-pad-y) 1rem 2rem;
-  position: sticky;
-  top: 0;
-  height: 100vh;
+  height: 100%;
   overflow-x: hidden;
   overflow-y: auto;
   scrollbar-gutter: stable;
@@ -239,18 +247,14 @@ body {
   justify-self: start;
   align-self: start;
   z-index: 1;
-  width: max-content;
-  max-width: max(
-    calc(9rem + 30px),
-    calc((100% - min(960px, 100%)) / 2 - 0.75rem + 30px)
-  );
+  width: var(--toc-lane-width);
+  max-width: var(--toc-lane-width);
   margin-top: var(--toc-offset-top);
-  height: calc(100vh - var(--toc-offset-top));
+  height: calc(100% - var(--toc-offset-top));
+  max-height: calc(100% - var(--toc-offset-top));
   background: transparent;
   border: 0;
-  padding: 0 0.75rem 2rem;
-  position: sticky;
-  top: var(--toc-offset-top);
+  padding: 0 0.45rem 2rem;
   overflow-x: hidden;
   overflow-y: auto;
   box-sizing: border-box;
@@ -303,10 +307,16 @@ body {
   grid-column: 2;
   grid-row: 1;
   justify-self: center;
-  width: min(960px, 100%);
-  max-width: 960px;
+  align-self: stretch;
+  width: min(var(--main-max-width), calc(100% - (2 * var(--toc-lane-width))));
+  max-width: var(--main-max-width);
+  height: 100%;
   padding: 1.5rem 2rem 3rem;
   z-index: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  box-sizing: border-box;
 }
 
 .top {
@@ -337,6 +347,8 @@ body {
   padding: var(--space-card-y) var(--space-card-x);
   color: var(--text);
   font-size: 0.98rem;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 /* Только margin-bottom: вертикальные отступы не складываются. */
@@ -516,6 +528,7 @@ body {
   border-collapse: collapse;
   width: 100%;
   max-width: 100%;
+  table-layout: fixed;
   font-size: 0.95rem;
 }
 
@@ -525,7 +538,9 @@ body {
   padding: 0.45rem 0.6rem;
   text-align: left;
   color: var(--text);
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .content th:last-child,
@@ -570,9 +585,41 @@ body {
   padding-left: 1.2rem;
 }
 
+@media (max-width: 1919px), (max-height: 1079px) {
+  .main {
+    justify-self: stretch;
+    width: 100%;
+    max-width: none;
+    /* Оставляем слева коридор под TOC, справа отдаём место контенту до края */
+    padding-left: calc(var(--toc-lane-width) + 2rem);
+    padding-right: 2rem;
+    box-sizing: border-box;
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --ui-scale: 1.15;
+  }
+}
+
+@media (min-width: 2200px) {
+  :root {
+    --ui-scale: 1.28;
+  }
+}
+
 @media (max-width: 860px) {
+  html,
+  body {
+    height: auto;
+    overflow: auto;
+  }
+
   .app {
     grid-template-columns: 1fr;
+    height: auto;
+    overflow: visible;
   }
 
   .sidebar {
@@ -605,6 +652,8 @@ body {
     justify-self: stretch;
     width: 100%;
     max-width: none;
+    height: auto;
+    overflow: visible;
     padding: 1rem;
   }
 }

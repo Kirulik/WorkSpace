@@ -1,0 +1,659 @@
+:root {
+  --ui-scale: 1;
+  --bg: #eff1f5;
+  --panel: #ffffff;
+  --sidebar: #ffffff;
+  --sidebar-text: #5f6773;
+  --sidebar-muted: #777f8b;
+  --sidebar-hover: #eff1f5;
+  --sidebar-border: #dbdfe8;
+  --accent: #4a515c;
+  --border: #dbdfe8;
+  --text: #1e2430;
+  --muted: #4a515c;
+  --code-bg: #e4e8f0;
+  --code-block: #dbdfe8;
+  --warn-bg: #f3f5f9;
+  --warn-border: #777f8b;
+  --radius: 6px;
+  --sidebar-width: calc(280px * var(--ui-scale));
+  --main-max-width: calc(960px * var(--ui-scale));
+  --toc-extra-width: calc(30px * var(--ui-scale));
+  /* Суммарная ширина второго сайдбара (карточки + скролл) */
+  --toc-lane-width: 220px;
+  --toc-main-gap: 12px;
+  --sidebar-pad-y: 1.25rem;
+  --brand-pad-top: 0.25rem;
+  --brand-pad-bottom: 1rem;
+  --brand-name-size: 1.25rem;
+  --brand-sub-size: 0.8rem;
+  --brand-sub-gap: 0.15rem;
+  /* Нижняя граница блока бренда = красная линия на макете */
+  --toc-offset-top: calc(
+    var(--sidebar-pad-y) + var(--brand-pad-top) + var(--brand-name-size) +
+    var(--brand-sub-gap) + var(--brand-sub-size) + var(--brand-pad-bottom)
+  );
+  --font: "Segoe UI", "Candara", "Trebuchet MS", sans-serif;
+  --mono: "Cascadia Mono", "Consolas", "Courier New", monospace;
+  --space-heading: 18px;
+  --space-section: 40px;
+  --space-para: 14px;
+  --space-card-y: 32px;
+  --space-card-x: 34px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  height: 100%;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  max-width: var(--sidebar-width);
+  background: var(--sidebar);
+  color: var(--sidebar-text);
+  border-right: 1px solid var(--sidebar-border);
+  padding: var(--sidebar-pad-y) 1rem 2rem;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+
+.brand {
+  display: block;
+  width: 100%;
+  appearance: none;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  padding: var(--brand-pad-top) 0.5rem var(--brand-pad-bottom);
+  border-bottom: 1px solid var(--sidebar-border);
+  margin-bottom: 1rem;
+  font: inherit;
+  color: inherit;
+}
+
+.brand:hover .brand-name,
+.brand:focus .brand-name {
+  color: var(--accent);
+}
+
+.brand:focus {
+  outline: none;
+}
+
+.brand-name {
+  font-size: var(--brand-name-size);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  line-height: 1;
+}
+
+.brand-sub {
+  font-size: var(--brand-sub-size);
+  color: var(--sidebar-muted);
+  margin-top: var(--brand-sub-gap);
+  line-height: 1;
+}
+
+.search-wrap {
+  display: block;
+  padding: 0 0.35rem 0.75rem;
+}
+
+.search-label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--sidebar-muted);
+  margin-bottom: 0.35rem;
+}
+
+#search {
+  width: 100%;
+  border: 1px solid var(--sidebar-border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 0.55rem 0.65rem;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+#search::placeholder {
+  color: var(--sidebar-muted);
+}
+
+#search:focus {
+  outline: 2px solid #c5cad6;
+  outline-offset: 1px;
+}
+
+.search-results {
+  margin: 0 0.35rem 0.75rem;
+  max-height: 40vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  background: var(--panel);
+  border-radius: var(--radius);
+  border: 1px solid var(--sidebar-border);
+}
+
+.search-results.hidden {
+  display: none;
+}
+
+.search-hit {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  color: var(--sidebar-text);
+  padding: 0.55rem 0.65rem;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.82rem;
+  border-bottom: 1px solid var(--sidebar-border);
+}
+
+.search-hit:hover,
+.search-hit:focus {
+  background: var(--sidebar-hover);
+  color: var(--sidebar-text);
+  outline: none;
+}
+
+.search-hit strong {
+  display: block;
+  color: var(--sidebar-text);
+  font-weight: 600;
+  font-size: inherit;
+}
+
+.search-hit:hover strong,
+.search-hit:focus strong {
+  color: var(--sidebar-text);
+  font-size: inherit;
+}
+
+.search-hit span {
+  color: var(--sidebar-muted);
+  font-size: 0.75rem;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.25rem;
+}
+
+.nav button {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--sidebar-text);
+  text-align: left;
+  padding: 0.5rem 0.65rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.88rem;
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+.nav button:hover {
+  background: var(--sidebar-hover);
+  color: var(--sidebar-text);
+}
+
+.nav button.active {
+  background: var(--sidebar-hover);
+  color: var(--sidebar-text);
+  font-weight: 500;
+}
+
+.toc {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: start;
+  align-self: start;
+  z-index: 1;
+  width: var(--toc-lane-width);
+  max-width: var(--toc-lane-width);
+  margin-top: var(--toc-offset-top);
+  height: calc(100% - var(--toc-offset-top));
+  max-height: calc(100% - var(--toc-offset-top));
+  background: transparent;
+  border: 0;
+  padding: 0 0.45rem 2rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.toc.hidden {
+  display: none;
+}
+
+.toc-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.toc-nav button {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--sidebar-text);
+  text-align: left;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.8rem;
+  line-height: 1.25;
+  font-weight: 500;
+  font-family: var(--mono);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.toc-nav button:hover {
+  border-color: #c5cad6;
+  color: var(--text);
+}
+
+.toc-nav button.active {
+  border-color: #aeb5c2;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.main {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  align-self: stretch;
+  width: min(var(--main-max-width), calc(100% - (2 * var(--toc-lane-width))));
+  max-width: var(--main-max-width);
+  height: 100%;
+  padding: 1.5rem 2rem 3rem;
+  z-index: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.top {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.top h1 {
+  margin: 0 0 0.4rem;
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  font-weight: 500;
+}
+
+.content {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: var(--space-card-y) var(--space-card-x);
+  color: var(--text);
+  font-size: 0.98rem;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Только margin-bottom: вертикальные отступы не складываются. */
+.content h1,
+.content h2,
+.content h3,
+.content p,
+.content pre,
+.content table,
+.content ul,
+.content ol,
+.content blockquote,
+.content details,
+.content hr,
+.content li {
+  margin-top: 0;
+}
+
+.content h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: var(--space-section);
+  padding: 0;
+  border-top: none;
+  color: var(--text);
+  line-height: 1;
+}
+
+.content h1 code {
+  font-size: 1em;
+  font-weight: 700;
+}
+
+.content h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: var(--space-heading);
+  padding: 0;
+  border: 0;
+  color: var(--text);
+  line-height: 1;
+}
+
+.content h3 {
+  font-size: 1.05rem;
+  margin-bottom: var(--space-heading);
+  padding: 0;
+  border: 0;
+  color: var(--text);
+  line-height: 1;
+}
+
+.content p,
+.content ul,
+.content ol,
+.content blockquote,
+.content details,
+.content pre,
+.content table {
+  margin-bottom: var(--space-para);
+}
+
+.content p,
+.content li,
+.content blockquote {
+  line-height: 1.55;
+}
+
+/* Между крупными подразделами: отступ даёт предыдущий блок, не следующий h2. */
+.content p:has(+ h2),
+.content p:has(+ h3),
+.content ul:has(+ h2),
+.content ul:has(+ h3),
+.content ol:has(+ h2),
+.content ol:has(+ h3),
+.content blockquote:has(+ h2),
+.content blockquote:has(+ h3),
+.content details:has(+ h2),
+.content details:has(+ h3),
+.content pre:has(+ h2),
+.content pre:has(+ h3),
+.content table:has(+ h2),
+.content table:has(+ h3) {
+  margin-bottom: var(--space-section);
+}
+
+.content blockquote:has(+ details) {
+  margin-bottom: var(--space-heading);
+}
+
+/* Перед разделителем — 40px у последнего блока карточки. */
+.content *:has(+ hr) {
+  margin-bottom: var(--space-section);
+}
+
+.content code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  background: none;
+  color: inherit;
+  padding: 0;
+  border-radius: 0;
+  font-weight: 600;
+}
+
+.content pre {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  background: #f8f9fb;
+  color: #1e2430;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: auto;
+  font-size: 0.9rem;
+}
+
+.content pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+  font-weight: 500;
+  font-family: var(--mono);
+  white-space: pre;
+}
+
+.content pre .tok-kw {
+  color: #6b2d8b;
+  font-weight: 700;
+}
+
+.content pre .tok-type {
+  color: #6b2d8b;
+  font-weight: 600;
+}
+
+.content pre .tok-str {
+  color: #a12c2c;
+}
+
+.content pre .tok-num {
+  color: #0a7a7a;
+}
+
+.content pre .tok-cmt {
+  color: #7a8494;
+  font-style: normal;
+  font-family: var(--mono);
+}
+
+.content hr {
+  border: 0;
+  height: 5px;
+  background: var(--border);
+  margin-bottom: var(--space-section);
+}
+
+.content blockquote {
+  margin-left: 0;
+  margin-right: 0;
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  background: var(--warn-bg);
+  border-left: 3px solid var(--warn-border);
+  color: var(--text);
+  font-weight: 500;
+  box-sizing: border-box;
+}
+
+.content a {
+  color: #2a3038;
+  font-weight: 600;
+}
+
+.content table {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
+  font-size: 0.95rem;
+}
+
+.content th,
+.content td {
+  border: 1px solid var(--border);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  color: var(--text);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.content th:last-child,
+.content td:last-child {
+  white-space: normal;
+  max-width: none;
+}
+
+.content th {
+  background: var(--bg);
+  font-weight: 700;
+}
+
+.content li {
+  margin-bottom: 0.25rem;
+}
+
+.content li:last-child {
+  margin-bottom: 0;
+}
+
+.content details {
+  width: 100%;
+}
+
+.content details summary {
+  cursor: pointer;
+  margin-top: 0;
+  margin-bottom: var(--space-para);
+}
+
+.content details pre {
+  width: 100%;
+}
+
+.welcome {
+  color: var(--text);
+}
+
+.welcome ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+}
+
+@media (max-width: 1919px), (max-height: 1079px) {
+  .main {
+    justify-self: stretch;
+    width: 100%;
+    max-width: none;
+    /* Оставляем слева коридор под TOC, справа отдаём место контенту до края */
+    padding-left: calc(var(--toc-lane-width) + 2rem);
+    padding-right: 2rem;
+    box-sizing: border-box;
+  }
+}
+
+@media (min-width: 1600px) {
+  :root {
+    --ui-scale: 1.15;
+  }
+}
+
+@media (min-width: 2200px) {
+  :root {
+    --ui-scale: 1.28;
+  }
+}
+
+@media (max-width: 860px) {
+  html,
+  body {
+    height: auto;
+    overflow: auto;
+  }
+
+  .app {
+    grid-template-columns: 1fr;
+    height: auto;
+    overflow: visible;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    height: auto;
+    max-height: none;
+  }
+
+  .toc {
+    grid-column: 1;
+    grid-row: auto;
+    position: relative;
+    width: 100%;
+    max-width: none;
+    margin-top: 0;
+    height: auto;
+    max-height: 40vh;
+    top: auto;
+    justify-self: stretch;
+    border-bottom: 1px solid var(--sidebar-border);
+    padding: 0.75rem 1rem;
+  }
+
+  .main {
+    grid-column: 1;
+    grid-row: auto;
+    justify-self: stretch;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    overflow: visible;
+    padding: 1rem;
+  }
+}

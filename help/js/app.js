@@ -17,11 +17,15 @@
   var tocEl = document.getElementById("toc");
   var tocNavEl = document.getElementById("toc-nav");
   var brandEl = document.getElementById("brand-home");
+  var mainEl = document.querySelector("main.main") || contentEl.parentElement;
 
   var currentId = null;
   var currentAnchor = null;
   var tocSuppressed = false;
   var tocUnlocked = false;
+  var tocSyncingFromClick = false;
+  var tocSpyRaf = 0;
+  var tocSpyUnlockTimer = 0;
 
   function byId(id) {
     for (var i = 0; i < data.sections.length; i++) {
@@ -76,6 +80,79 @@
     );
   }
 
+  function pauseTocSpy(ms) {
+    tocSyncingFromClick = true;
+    if (tocSpyUnlockTimer) clearTimeout(tocSpyUnlockTimer);
+    tocSpyUnlockTimer = setTimeout(function () {
+      tocSyncingFromClick = false;
+      tocSpyUnlockTimer = 0;
+    }, ms || 650);
+  }
+
+  function setTocActive(anchor) {
+    currentAnchor = anchor || null;
+    var buttons = tocNavEl.querySelectorAll("button");
+    var activeBtn = null;
+    for (var i = 0; i < buttons.length; i++) {
+      var btn = buttons[i];
+      if (btn.dataset.anchor === currentAnchor) {
+        btn.classList.add("active");
+        activeBtn = btn;
+      } else {
+        btn.classList.remove("active");
+      }
+    }
+    if (activeBtn && typeof activeBtn.scrollIntoView === "function") {
+      var btnRect = activeBtn.getBoundingClientRect();
+      var tocRect = tocEl.getBoundingClientRect();
+      if (btnRect.top < tocRect.top + 4 || btnRect.bottom > tocRect.bottom - 4) {
+        activeBtn.scrollIntoView({ block: "nearest" });
+      }
+    }
+  }
+
+  function updateTocFromScroll() {
+    if (!shouldShowToc() || !currentId || tocSyncingFromClick) return;
+    if (tocEl.classList.contains("hidden")) return;
+    var entries = sectionEntries(currentId);
+    if (!entries.length) return;
+
+    var probe = Math.min(170, Math.max(90, window.innerHeight * 0.2));
+    var bestId = null;
+    for (var i = 0; i < entries.length; i++) {
+      var el = document.getElementById(entries[i].id);
+      if (!el) continue;
+      if (el.getBoundingClientRect().top <= probe) {
+        bestId = entries[i].id;
+      }
+    }
+    if (!bestId) {
+      for (var j = 0; j < entries.length; j++) {
+        var el2 = document.getElementById(entries[j].id);
+        if (!el2) continue;
+        if (el2.getBoundingClientRect().bottom > 40) {
+          bestId = entries[j].id;
+          break;
+        }
+      }
+    }
+    if (!bestId || bestId === currentAnchor) return;
+
+    setTocActive(bestId);
+    var desired = "#" + currentId + "/" + bestId;
+    if (location.hash !== desired) {
+      history.replaceState(null, "", location.pathname + location.search + desired);
+    }
+  }
+
+  function onScrollSpy() {
+    if (tocSpyRaf) return;
+    tocSpyRaf = requestAnimationFrame(function () {
+      tocSpyRaf = 0;
+      updateTocFromScroll();
+    });
+  }
+
   function renderToc(sectionId, activeAnchor) {
     if (!shouldShowToc()) {
       hideToc();
@@ -92,8 +169,16 @@
       btn.type = "button";
       btn.textContent = shortEntryTitle(e.title);
       btn.title = e.title;
+      btn.dataset.anchor = e.id;
       if (e.id === activeAnchor) btn.className = "active";
       btn.addEventListener("click", function () {
+        if (currentId === sectionId) {
+          pauseTocSpy(700);
+          setTocActive(e.id);
+          setHash(sectionId, e.id);
+          scrollToEntry(e.id);
+          return;
+        }
         showSection(sectionId, e.id, true);
       });
       tocNavEl.appendChild(btn);
@@ -291,6 +376,10 @@
     clearHash();
   }
 
+  function scrollRoot() {
+    return mainEl || document.scrollingElement || document.documentElement;
+  }
+
   function scrollToEntry(anchor) {
     var el = document.getElementById(anchor);
     if (!el) return;
@@ -304,7 +393,14 @@
       }
       node = node.parentElement;
     }
-    target.scrollIntoView({ block: "start" });
+    var root = scrollRoot();
+    if (root && root !== document.documentElement && root !== document.body) {
+      var rootRect = root.getBoundingClientRect();
+      var targetRect = target.getBoundingClientRect();
+      root.scrollTop += targetRect.top - rootRect.top;
+    } else {
+      target.scrollIntoView({ block: "start" });
+    }
   }
 
   function showSection(sectionId, anchor, updateHash) {
@@ -323,10 +419,13 @@
     renderToc(sectionId, currentAnchor);
     if (updateHash) setHash(sectionId, anchor || null);
     if (anchor) {
+      pauseTocSpy(800);
       requestAnimationFrame(function () {
         scrollToEntry(anchor);
       });
     } else {
+      var root = scrollRoot();
+      if (root) root.scrollTop = 0;
       window.scrollTo(0, 0);
     }
   }
@@ -512,6 +611,12 @@
     if (p.sectionId) showSection(p.sectionId, p.anchor, false);
     else showWelcome();
   });
+
+  if (mainEl) {
+    mainEl.addEventListener("scroll", onScrollSpy, { passive: true });
+  }
+  window.addEventListener("scroll", onScrollSpy, { passive: true });
+  window.addEventListener("resize", onScrollSpy);
 
   var initial = parseHash();
   if (initial.sectionId) showSection(initial.sectionId, initial.anchor, false);
