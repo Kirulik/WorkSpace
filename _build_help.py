@@ -24,18 +24,18 @@ ASSETS = ROOT / "_help_assets"
 # Порядок разделов в HTML-справке (slug = имя .md без расширения)
 SECTIONS = [
     ("01-osnovnye-funktsii", "Основные функции"),
-    ("02-json-obekty", "JSON объекты"),
+    ("02-json-obekty", "JSON-объекты"),
     ("03-stroki-i-formatirovanie", "Строки и форматирование"),
     ("04-format-veschestvennyh-chisel", "Формат вещественных чисел"),
     ("05-data-i-vremya", "Дата и время"),
     ("06-predstavlenie-hex", "Представление HEX чисел"),
     ("07-kontrolnye-summy-crc", "Контрольные суммы CRC8 и CRC16"),
     ("08-fayly", "Файлы"),
-    ("09-funktsii-globalnyh-peremennyh", "Функции глобальных переменных"),
     ("10-server-parametry-nastroek", "Сервер. Параметры настроек"),
     ("11-server-otpravka-soobscheniy", "Сервер. Отправка сообщений"),
     ("12-server-zhurnaly", "Сервер. Универсальные журналы/справочники"),
     ("13-konstruktor-sreda", "Конструктор. Переменные среды"),
+    ("09-funktsii-globalnyh-peremennyh", "Конструктор. Функции глобальных переменных"),
 ]
 
 
