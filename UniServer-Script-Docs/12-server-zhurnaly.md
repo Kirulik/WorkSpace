@@ -67,7 +67,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -105,7 +105,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -147,7 +147,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -205,7 +205,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/Скрипты/ScriptsJournal`; `Материалы для документации/Скрипты/ScriptsAutoControl`
+
 
 ---
 
@@ -252,7 +252,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`; `Материалы для документации/Скрипты/ScriptsAutoControl`; `Материалы для документации/Скрипты/ScriptsCraneScale`
+
 
 ---
 
@@ -293,7 +293,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -338,7 +338,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`; `Материалы для документации/functions.txt`
+
 
 ---
 
@@ -382,7 +382,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -420,7 +420,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -461,7 +461,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`; `Материалы для документации/Скрипты/ScriptsAutoControl`
+
 
 ---
 
@@ -503,7 +503,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsAutoControl`; `Материалы для документации/Скрипты/ScriptsCraneScale`
+
 
 ---
 
@@ -548,7 +548,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -596,7 +596,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -635,7 +635,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`; `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -674,7 +674,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`; `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -713,7 +713,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -754,7 +754,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -793,7 +793,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -834,7 +834,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -873,7 +873,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -914,7 +914,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -954,7 +954,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -995,7 +995,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---
 
@@ -1040,7 +1040,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -1084,6 +1084,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/Скрипты/ScriptsJournal`
+
 
 ---

@@ -42,7 +42,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -85,7 +85,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -126,7 +126,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -167,7 +167,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -208,7 +208,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -249,7 +249,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -284,7 +284,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -319,7 +319,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -357,7 +357,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -395,7 +395,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -433,7 +433,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -471,7 +471,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -509,7 +509,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 
@@ -546,6 +546,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---

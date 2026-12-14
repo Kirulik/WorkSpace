@@ -38,8 +38,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`; `Материалы для документации/Скрипты/ScriptsBunkerScale`; `Материалы для документации/Скрипты/ScriptsCraneScale`
-
 ---
 
 <a id="ispackedguid"></a>
@@ -77,8 +75,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`; `Материалы для документации/Скрипты/ScriptsJournal`
-
 ---
 
 <a id="sleep"></a>
@@ -114,8 +110,6 @@ end
 ```
 
 </details>
-
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
 
 ---
 
@@ -156,8 +150,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
-
 ---
 
 <a id="varisemptyornull"></a>
@@ -195,8 +187,6 @@ end
 ```
 
 </details>
-
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
 
 ---
 
@@ -236,7 +226,5 @@ end
 ```
 
 </details>
-
-_Источники сведений:_ `Материалы для документации/functions.txt`; `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`
 
 ---

@@ -41,7 +41,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/functions.txt`; `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -82,7 +82,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -123,7 +123,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -164,6 +164,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---

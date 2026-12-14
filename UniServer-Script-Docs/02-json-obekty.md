@@ -74,8 +74,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
-
 ---
 
 <a id="escapejson"></a>
@@ -111,8 +109,6 @@ end
 ```
 
 </details>
-
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
 
 ---
 
@@ -150,8 +146,6 @@ end
 ```
 
 </details>
-
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
 
 ---
 
@@ -191,8 +185,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
-
 ---
 
 <a id="obj"></a>
@@ -229,8 +221,6 @@ end
 ```
 
 </details>
-
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
 
 ---
 
@@ -270,8 +260,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
-
 ---
 
 <a id="json"></a>
@@ -310,7 +298,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
 
 ---
 
@@ -353,7 +340,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
 
 ---
 
@@ -402,6 +388,5 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/EventScript_desc.txt`; `Материалы для документации/source/fsCommon.pas`
 
 ---

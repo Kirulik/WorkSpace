@@ -41,7 +41,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -79,6 +79,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---

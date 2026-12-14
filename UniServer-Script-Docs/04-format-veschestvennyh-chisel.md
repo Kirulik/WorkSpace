@@ -46,7 +46,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`; `Материалы для документации/Скрипты/ScriptsBunkerScale`; `Материалы для документации/Скрипты/ScriptsCraneScale`
+
 
 ---
 
@@ -85,7 +85,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---
 <a id="todouble"></a>
@@ -124,6 +124,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/fsCommon.pas`
+
 
 ---

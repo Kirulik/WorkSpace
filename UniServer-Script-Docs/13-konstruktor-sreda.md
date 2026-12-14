@@ -91,7 +91,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -127,7 +127,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -165,7 +165,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -201,7 +201,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -237,7 +237,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -276,7 +276,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -325,7 +325,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -361,7 +361,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -397,7 +397,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -433,7 +433,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -471,7 +471,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -507,7 +507,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -543,7 +543,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -579,7 +579,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -615,7 +615,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -651,7 +651,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -689,7 +689,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -734,7 +734,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -773,7 +773,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -812,7 +812,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -851,7 +851,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -890,7 +890,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -927,7 +927,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -963,7 +963,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -999,7 +999,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -1035,7 +1035,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -1071,7 +1071,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -1114,7 +1114,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -1155,7 +1155,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/functions.txt`
+
 
 ---
 
@@ -1193,7 +1193,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`
+
 
 ---
 
@@ -1232,7 +1232,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`
+
 
 ---
 
@@ -1271,7 +1271,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`
+
 
 ---
 
@@ -1310,7 +1310,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -1347,7 +1347,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---
 
@@ -1392,6 +1392,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/PluginAPI_TLB.pas`
+
 
 ---

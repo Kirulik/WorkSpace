@@ -46,7 +46,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -90,7 +90,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/source/fsCoreScript.pas`
+
 
 ---
 
@@ -127,7 +127,7 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/Скрипты/ScriptsAutoControl`
+
 
 ---
 
@@ -170,6 +170,6 @@ end
 
 </details>
 
-_Источники сведений:_ `Материалы для документации/source/_odt_extract/PluginAPI_desc.txt`; `Материалы для документации/Скрипты/ScriptsAutoControl`
+
 
 ---
